@@ -1,0 +1,117 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * dharma-gothic-c:
+ *   - http://typekit.com/eulas/00000000000000007735c15d
+ *   - http://typekit.com/eulas/00000000000000007735c158
+ *   - http://typekit.com/eulas/00000000000000007735c162
+ *   - http://typekit.com/eulas/00000000000000007735c166
+ *   - http://typekit.com/eulas/00000000000000007735c16e
+ * dharma-gothic-e:
+ *   - http://typekit.com/eulas/00000000000000007735c149
+ *   - http://typekit.com/eulas/00000000000000007735c16a
+ *   - http://typekit.com/eulas/00000000000000007735c15c
+ *   - http://typekit.com/eulas/00000000000000007735c167
+ *   - http://typekit.com/eulas/00000000000000007735c16d
+ * dharma-gothic-m:
+ *   - http://typekit.com/eulas/00000000000000007735c157
+ *   - http://typekit.com/eulas/00000000000000007735c161
+ *   - http://typekit.com/eulas/00000000000000007735c17d
+ *   - http://typekit.com/eulas/00000000000000007735c180
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2026-10-12 11:04:27 UTC"}*/
+
+@import url("/__assets/p.typekit.net/p.css?s=1&k=xaw6xmn&ht=tk&f=37199.37201.37202.37203.37204.37213.37215.37216.37217.37218.37229.37230.37231.37232&a=323459955&app=typekit&e=css");
+
+@font-face {
+font-family:"dharma-gothic-c";
+src:url("/__assets/use.typekit.net/af/627bf2/00000000000000007735c15d/31/l?subset_id=2&fvd=i3&v=3") format("woff2"),url("/__assets/use.typekit.net/af/627bf2/00000000000000007735c15d/31/d?subset_id=2&fvd=i3&v=3") format("woff"),url("/__assets/use.typekit.net/af/627bf2/00000000000000007735c15d/31/a?subset_id=2&fvd=i3&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-c";
+src:url("/__assets/use.typekit.net/af/417afd/00000000000000007735c158/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("/__assets/use.typekit.net/af/417afd/00000000000000007735c158/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("/__assets/use.typekit.net/af/417afd/00000000000000007735c158/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-c";
+src:url("/__assets/use.typekit.net/af/746195/00000000000000007735c162/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff2"),url("/__assets/use.typekit.net/af/746195/00000000000000007735c162/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff"),url("/__assets/use.typekit.net/af/746195/00000000000000007735c162/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-c";
+src:url("/__assets/use.typekit.net/af/99378a/00000000000000007735c166/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("/__assets/use.typekit.net/af/99378a/00000000000000007735c166/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("/__assets/use.typekit.net/af/99378a/00000000000000007735c166/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-c";
+src:url("/__assets/use.typekit.net/af/d5023c/00000000000000007735c16e/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff2"),url("/__assets/use.typekit.net/af/d5023c/00000000000000007735c16e/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff"),url("/__assets/use.typekit.net/af/d5023c/00000000000000007735c16e/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-e";
+src:url("/__assets/use.typekit.net/af/1bf8ff/00000000000000007735c149/31/l?subset_id=2&fvd=i3&v=3") format("woff2"),url("/__assets/use.typekit.net/af/1bf8ff/00000000000000007735c149/31/d?subset_id=2&fvd=i3&v=3") format("woff"),url("/__assets/use.typekit.net/af/1bf8ff/00000000000000007735c149/31/a?subset_id=2&fvd=i3&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-e";
+src:url("/__assets/use.typekit.net/af/bf56ba/00000000000000007735c16a/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("/__assets/use.typekit.net/af/bf56ba/00000000000000007735c16a/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("/__assets/use.typekit.net/af/bf56ba/00000000000000007735c16a/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-e";
+src:url("/__assets/use.typekit.net/af/f2dab6/00000000000000007735c15c/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff2"),url("/__assets/use.typekit.net/af/f2dab6/00000000000000007735c15c/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff"),url("/__assets/use.typekit.net/af/f2dab6/00000000000000007735c15c/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-e";
+src:url("/__assets/use.typekit.net/af/cacb5d/00000000000000007735c167/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff2"),url("/__assets/use.typekit.net/af/cacb5d/00000000000000007735c167/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff"),url("/__assets/use.typekit.net/af/cacb5d/00000000000000007735c167/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-e";
+src:url("/__assets/use.typekit.net/af/2ad6ba/00000000000000007735c16d/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("/__assets/use.typekit.net/af/2ad6ba/00000000000000007735c16d/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("/__assets/use.typekit.net/af/2ad6ba/00000000000000007735c16d/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-m";
+src:url("/__assets/use.typekit.net/af/283d8b/00000000000000007735c157/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("/__assets/use.typekit.net/af/283d8b/00000000000000007735c157/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("/__assets/use.typekit.net/af/283d8b/00000000000000007735c157/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-m";
+src:url("/__assets/use.typekit.net/af/0b98b2/00000000000000007735c161/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff2"),url("/__assets/use.typekit.net/af/0b98b2/00000000000000007735c161/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff"),url("/__assets/use.typekit.net/af/0b98b2/00000000000000007735c161/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-m";
+src:url("/__assets/use.typekit.net/af/d7d881/00000000000000007735c17d/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("/__assets/use.typekit.net/af/d7d881/00000000000000007735c17d/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("/__assets/use.typekit.net/af/d7d881/00000000000000007735c17d/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"dharma-gothic-m";
+src:url("/__assets/use.typekit.net/af/6c0c1f/00000000000000007735c180/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff2"),url("/__assets/use.typekit.net/af/6c0c1f/00000000000000007735c180/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff"),url("/__assets/use.typekit.net/af/6c0c1f/00000000000000007735c180/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+.tk-dharma-gothic-c { font-family: "dharma-gothic-c",sans-serif; }
+.tk-dharma-gothic-e { font-family: "dharma-gothic-e",sans-serif; }
+.tk-dharma-gothic-m { font-family: "dharma-gothic-m",sans-serif; }
