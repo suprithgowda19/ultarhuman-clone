@@ -148,6 +148,10 @@
       "handle": "filesystem"
     },
     {
+      "src": "^/_next/static/immutable/(.*)$",
+      "dest": "/_next/static/archive/$1"
+    },
+    {
       "src": "^/$",
       "dest": "/index.html"
     },
