@@ -34,11 +34,20 @@ function safeDecode(str) {
   }
 }
 
-function findAsset(rawUrl, pathname) {
-  if (ASSETS[rawUrl]) return ASSETS[rawUrl];
-  if (ASSETS[pathname]) return ASSETS[pathname];
+function restoreDoubleSlash(str) {
+  return str.replace(/\/(https?):\/(?!\/)/g, "/$1://");
+}
 
-  const match = CDN_RESOURCE.exec(safeDecode(rawUrl));
+function findAsset(rawUrl, pathname) {
+  const normUrl = restoreDoubleSlash(rawUrl);
+  const normPath = restoreDoubleSlash(pathname);
+
+  if (ASSETS[rawUrl]) return ASSETS[rawUrl];
+  if (ASSETS[normUrl]) return ASSETS[normUrl];
+  if (ASSETS[pathname]) return ASSETS[pathname];
+  if (ASSETS[normPath]) return ASSETS[normPath];
+
+  const match = CDN_RESOURCE.exec(safeDecode(normUrl));
   if (!match) return null;
 
   let origin;
