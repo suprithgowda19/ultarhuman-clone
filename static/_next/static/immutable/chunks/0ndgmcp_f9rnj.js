@@ -1,0 +1,5 @@
+;!function(){try { var e="undefined"!=typeof globalThis?globalThis:"undefined"!=typeof global?global:"undefined"!=typeof window?window:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&((e._debugIds|| (e._debugIds={}))[n]="7da0c41e-3804-cd53-d204-d092574846da")}catch(e){}}();
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,452083,a=>{"use strict";var b=a.i(843476),c=a.i(990286),d=a.i(468437),e=a.i(213701);a.s(["default",0,()=>(0,b.jsx)("main",{children:(0,b.jsx)("div",{children:(0,b.jsx)(c.Layout,{baseImage:"/web_v2/backgrounds/ring-claim-fox-doc-v2.png",children:(0,b.jsx)(d.Form,{defaultColorByPage:e.B.MATTE_GREY})})})})])}]);
+
+//# debugId=7da0c41e-3804-cd53-d204-d092574846da
+//# sourceMappingURL=1r042x7lvblld.js.map

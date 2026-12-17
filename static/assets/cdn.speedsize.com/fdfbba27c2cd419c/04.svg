@@ -1,0 +1,21 @@
+<svg width="101" height="100" viewBox="0 0 101 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_1197_951)">
+<path d="M50.25 10C50.25 10 51.8921 29.9169 52.2004 45.3686C61.0958 36.9866 72.919 27.3727 72.919 27.3727C72.919 27.3727 63.3263 39.17 54.9508 48.062C68.7778 48.3994 86.25 50 86.25 50C86.25 50 68.7434 51.6038 54.91 51.939C63.2852 60.8309 72.8774 72.6275 72.8774 72.6275C72.8774 72.6275 61.0903 63.043 52.1997 54.6701C51.8894 70.1163 50.25 90 50.25 90C50.25 90 48.6133 70.1493 48.3011 54.7086C39.4152 63.0724 27.6642 72.6275 27.6642 72.6275C27.6642 72.6275 37.2557 60.8318 45.6308 51.94C31.791 51.6069 14.25 50 14.25 50C14.25 50 31.7565 48.3962 45.5899 48.061C37.2147 39.1691 27.6226 27.3727 27.6226 27.3727C27.6226 27.3727 39.4097 36.9571 48.3003 45.33C48.6106 29.8838 50.25 10 50.25 10Z" fill="url(#paint0_radial_1197_951)"/>
+</g>
+<path d="M50.25 10C50.25 10 51.8921 29.9169 52.2004 45.3686C61.0958 36.9866 72.919 27.3727 72.919 27.3727C72.919 27.3727 63.3263 39.17 54.9508 48.062C68.7778 48.3994 86.25 50 86.25 50C86.25 50 68.7434 51.6038 54.91 51.939C63.2852 60.8309 72.8774 72.6275 72.8774 72.6275C72.8774 72.6275 61.0903 63.043 52.1997 54.6701C51.8894 70.1163 50.25 90 50.25 90C50.25 90 48.6133 70.1493 48.3011 54.7086C39.4152 63.0724 27.6642 72.6275 27.6642 72.6275C27.6642 72.6275 37.2557 60.8318 45.6308 51.94C31.791 51.6069 14.25 50 14.25 50C14.25 50 31.7565 48.3962 45.5899 48.061C37.2147 39.1691 27.6226 27.3727 27.6226 27.3727C27.6226 27.3727 39.4097 36.9571 48.3003 45.33C48.6106 29.8838 50.25 10 50.25 10Z" fill="url(#paint1_radial_1197_951)"/>
+<defs>
+<filter id="filter0_f_1197_951" x="13.25" y="9" width="74" height="82" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.5" result="effect1_foregroundBlur_1197_951"/>
+</filter>
+<radialGradient id="paint0_radial_1197_951" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50.25 48.5) rotate(57.4396) scale(49.2392 38.0943)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#3A3A3A" stop-opacity="0.73"/>
+</radialGradient>
+<radialGradient id="paint1_radial_1197_951" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50.25 48.5) rotate(57.4396) scale(49.2392 38.0943)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#3A3A3A" stop-opacity="0.73"/>
+</radialGradient>
+</defs>
+</svg>

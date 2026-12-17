@@ -1,0 +1,5 @@
+;!function(){try { var e="undefined"!=typeof globalThis?globalThis:"undefined"!=typeof global?global:"undefined"!=typeof window?window:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&((e._debugIds|| (e._debugIds={}))[n]="5931c36f-1b10-da32-22f0-b3ea43c29152")}catch(e){}}();
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,737724,a=>{"use strict";var b=a.i(843476),c=a.i(948148),d=a.i(40552),e=a.i(680490),f=a.i(206673),g=a.i(174053);a.s(["default",0,function(){let a=(0,c.f)("common"),{productName:h}=(0,d.f)();return(0,b.jsx)(f.n,{children:(0,b.jsxs)("div",{className:`hero-modal ${g.default.root}`,"data-testid":"hero-categories-modal",children:[(0,b.jsxs)("header",{className:g.default.header,children:[(0,b.jsx)("h2",{className:g.default.title,children:a("heroVerify.categoriesModal.title")}),(0,b.jsx)("p",{className:g.default.subtitle,children:a("heroVerify.categoriesModal.subtitle",{productName:h})})]}),(0,b.jsx)(e.f,{preloadLeadImages:!0})]})})}])}]);
+
+//# debugId=5931c36f-1b10-da32-22f0-b3ea43c29152
+//# sourceMappingURL=0b4v63qaidycb.js.map

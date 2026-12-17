@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="574px" height="574px" viewBox="0 0 574 574" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Device</title>
+    <defs>
+        <radialGradient cx="0%" cy="0%" fx="0%" fy="0%" r="161.011862%" id="radialGradient-1">
+            <stop stop-color="#000000" offset="0%"></stop>
+            <stop stop-color="#1F1F1F" offset="100%"></stop>
+        </radialGradient>
+        <path d="M212,-9.18485099e-16 C252.274314,-6.47978643e-15 289.254641,10.1307841 320.662049,28.11342 C352.069456,46.096056 377.903944,71.9305438 395.88658,103.337951 C413.869216,134.745359 424,171.725686 424,212 C424,252.274314 413.869216,289.254641 395.88658,320.662049 C377.903944,352.069456 352.069456,377.903944 320.662049,395.88658 C289.254641,413.869216 252.274314,424 212,424 C171.725686,424 134.745359,413.869216 103.337951,395.88658 C71.9305438,377.903944 46.096056,352.069456 28.11342,320.662049 C10.1307841,289.254641 4.31985762e-15,252.274314 -6.123234e-16,212 C-4.31985762e-15,171.725686 10.1307841,134.745359 28.11342,103.337951 C46.096056,71.9305438 71.9305438,46.096056 103.337951,28.11342 C134.745359,10.1307841 171.725686,6.47978643e-15 212,-9.18485099e-16 Z" id="path-2"></path>
+        <filter x="-26.4%" y="-26.4%" width="152.8%" height="152.8%" filterUnits="objectBoundingBox" id="filter-3">
+            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="0" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="37" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <radialGradient cx="0%" cy="0%" fx="0%" fy="0%" r="93.9079659%" id="radialGradient-4">
+            <stop stop-color="#2D2D2D" offset="0%"></stop>
+            <stop stop-color="#131313" offset="100%"></stop>
+        </radialGradient>
+        <path d="M212,35 C309.754401,35 389,114.245599 389,212 C389,309.754401 309.754401,389 212,389 C114.245599,389 35,309.754401 35,212 C35,114.245599 114.245599,35 212,35 Z" id="path-5"></path>
+        <filter x="-7.8%" y="-6.6%" width="115.5%" height="115.5%" filterUnits="objectBoundingBox" id="filter-6">
+            <feMorphology radius="1.5" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="4" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="8" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-6.9%" y="-5.8%" width="113.8%" height="113.8%" filterUnits="objectBoundingBox" id="filter-7">
+            <feGaussianBlur stdDeviation="5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="4" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.119451349 0" type="matrix" in="shadowInnerInner1" result="shadowMatrixInner1"></feColorMatrix>
+            <feGaussianBlur stdDeviation="4.5" in="SourceAlpha" result="shadowBlurInner2"></feGaussianBlur>
+            <feOffset dx="0" dy="-4" in="shadowBlurInner2" result="shadowOffsetInner2"></feOffset>
+            <feComposite in="shadowOffsetInner2" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner2"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowInnerInner2" result="shadowMatrixInner2"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixInner1"></feMergeNode>
+                <feMergeNode in="shadowMatrixInner2"></feMergeNode>
+            </feMerge>
+        </filter>
+        <filter x="-7.1%" y="-7.1%" width="114.2%" height="114.2%" filterUnits="objectBoundingBox" id="filter-8">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.08 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Section" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="section-/-sequence-/-Device-/-Start" transform="translate(-560.000000, 165.000000)">
+            <g id="Device" transform="translate(160.000000, -176.000000)">
+                <g transform="translate(475.000000, 86.000000)">
+                    <g id="Rectangle">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                        <use stroke="#000000" stroke-width="2" fill-opacity="0.71" fill="url(#radialGradient-1)" fill-rule="evenodd" xlink:href="#path-2"></use>
+                    </g>
+                    <g id="Rectangle-Copy">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                        <use fill="url(#radialGradient-4)" fill-rule="evenodd" xlink:href="#path-5"></use>
+                        <use fill="black" fill-opacity="1" filter="url(#filter-7)" xlink:href="#path-5"></use>
+                        <use stroke="#000000" stroke-width="3" xlink:href="#path-5"></use>
+                    </g>
+                    <g id="Logo-/-89" transform="translate(156.000000, 163.000000)" fill="#040404" filter="url(#filter-8)">
+                        <path d="M100.935943,14.9245283 L100.935943,47.1261143 L82.888,47.1255283 L113,74.2419462 L91.1267462,98.0754717 L56.4994919,66.8937978 L21.8732538,98.0754717 L0,74.2419462 L30.112,47.1255283 L12.0238434,47.1261143 L12.0238434,14.9245283 L100.935943,14.9245283 Z" id="Combined-Shape"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

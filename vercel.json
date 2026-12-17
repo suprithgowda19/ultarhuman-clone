@@ -1,13 +1,475 @@
 {
-  "functions": {
-    "api/index.js": {
-      "includeFiles": "{index.html,assets/**}"
-    }
-  },
-  "rewrites": [
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": "static",
+  "routes": [
     {
-      "source": "/(.*)",
-      "destination": "/api/index"
+      "src": "^/.*$",
+      "headers": {
+        "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' blob:; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'self'",
+        "referrer-policy": "no-referrer"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "edition",
+          "value": "^dune\\-part\\-three$"
+        }
+      ],
+      "dest": "/in/ring-pro/buy/_options/edition-dune-part-three/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^BLACK$"
+        }
+      ],
+      "dest": "/in/ring-pro/buy/_options/color-black/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^GOLD$"
+        }
+      ],
+      "dest": "/in/ring-pro/buy/_options/color-gold/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^SILVER$"
+        }
+      ],
+      "dest": "/in/ring-pro/buy/_options/color-silver/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^TITANIUM$"
+        }
+      ],
+      "dest": "/in/ring-pro/buy/_options/color-titanium/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^ASTER_BLACK$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/color-aster_black/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^BIONIC_GOLD$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/color-bionic_gold/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^MATTE_GREY$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/color-matte_grey/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^RAW_TITANIUM$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/color-raw_titanium/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "color",
+          "value": "^SPACE_SILVER$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/color-space_silver/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "flow",
+          "value": "^clue$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/flow-clue/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "has": [
+        {
+          "type": "query",
+          "key": "heroCategory",
+          "value": "^veterans$"
+        }
+      ],
+      "dest": "/in/ring/buy/_options/herocategory-veterans/index.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "^/$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/blog/?$",
+      "dest": "/blog/index.html"
+    },
+    {
+      "src": "^/blog/how\\-to\\-use\\-the\\-ultrahuman\\-ring\\-sizing\\-kit/?$",
+      "dest": "/blog/how-to-use-the-ultrahuman-ring-sizing-kit/index.html"
+    },
+    {
+      "src": "^/in/?$",
+      "dest": "/in/index.html"
+    },
+    {
+      "src": "^/in/blood\\-vision/?$",
+      "dest": "/in/blood-vision/index.html"
+    },
+    {
+      "src": "^/in/blood\\-vision/buy/?$",
+      "dest": "/in/blood-vision/buy/index.html"
+    },
+    {
+      "src": "^/in/blood\\-vision/faq/?$",
+      "dest": "/in/blood-vision/faq/index.html"
+    },
+    {
+      "src": "^/in/blood\\-vision/tests/?$",
+      "dest": "/in/blood-vision/tests/index.html"
+    },
+    {
+      "src": "^/in/diesel\\-ultrahuman\\-ring/?$",
+      "dest": "/in/diesel-ultrahuman-ring/index.html"
+    },
+    {
+      "src": "^/in/diesel\\-ultrahuman\\-ring/faq/?$",
+      "dest": "/in/diesel-ultrahuman-ring/faq/index.html"
+    },
+    {
+      "src": "^/in/dune\\-part\\-three/?$",
+      "dest": "/in/dune-part-three/index.html"
+    },
+    {
+      "src": "^/in/for\\-work/?$",
+      "dest": "/in/for-work/index.html"
+    },
+    {
+      "src": "^/in/gifting/gift\\-card/?$",
+      "dest": "/in/gifting/gift-card/index.html"
+    },
+    {
+      "src": "^/in/heroes/?$",
+      "dest": "/in/heroes/index.html"
+    },
+    {
+      "src": "^/in/home/?$",
+      "dest": "/in/home/index.html"
+    },
+    {
+      "src": "^/in/how\\-it\\-works/?$",
+      "dest": "/in/how-it-works/index.html"
+    },
+    {
+      "src": "^/in/m1/?$",
+      "dest": "/in/m1/index.html"
+    },
+    {
+      "src": "^/in/max/redeem/?$",
+      "dest": "/in/max/redeem/index.html"
+    },
+    {
+      "src": "^/in/partners/?$",
+      "dest": "/in/partners/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/?$",
+      "dest": "/in/performance-lab/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/buy/?$",
+      "dest": "/in/performance-lab/buy/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/contact/?$",
+      "dest": "/in/performance-lab/contact/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/gift/?$",
+      "dest": "/in/performance-lab/gift/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/glp/?$",
+      "dest": "/in/performance-lab/glp/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/iv\\-lounge/?$",
+      "dest": "/in/performance-lab/iv-lounge/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/leaderboard/?$",
+      "dest": "/in/performance-lab/leaderboard/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/partner\\-with\\-us/?$",
+      "dest": "/in/performance-lab/partner-with-us/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/recovery/?$",
+      "dest": "/in/performance-lab/recovery/index.html"
+    },
+    {
+      "src": "^/in/performance\\-lab/waitlist/?$",
+      "dest": "/in/performance-lab/waitlist/index.html"
+    },
+    {
+      "src": "^/in/photon/?$",
+      "dest": "/in/photon/index.html"
+    },
+    {
+      "src": "^/in/photon/buy/?$",
+      "dest": "/in/photon/buy/index.html"
+    },
+    {
+      "src": "^/in/photon/faq/?$",
+      "dest": "/in/photon/faq/index.html"
+    },
+    {
+      "src": "^/in/powerplugs/?$",
+      "dest": "/in/powerplugs/index.html"
+    },
+    {
+      "src": "^/in/powerplugs/redeem/?$",
+      "dest": "/in/powerplugs/redeem/index.html"
+    },
+    {
+      "src": "^/in/pricing/?$",
+      "dest": "/in/pricing/index.html"
+    },
+    {
+      "src": "^/in/print\\-sizing\\-kit/?$",
+      "dest": "/in/print-sizing-kit/index.html"
+    },
+    {
+      "src": "^/in/privacyPolicy/?$",
+      "dest": "/in/privacyPolicy/index.html"
+    },
+    {
+      "src": "^/in/pulsomics/?$",
+      "dest": "/in/pulsomics/index.html"
+    },
+    {
+      "src": "^/in/rare/?$",
+      "dest": "/in/rare/index.html"
+    },
+    {
+      "src": "^/in/rare/buy/?$",
+      "dest": "/in/rare/buy/index.html"
+    },
+    {
+      "src": "^/in/retail/?$",
+      "dest": "/in/retail/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/?$",
+      "dest": "/in/ring-pro/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/?$",
+      "dest": "/in/ring-pro/buy/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/_options/color\\-black/?$",
+      "dest": "/in/ring-pro/buy/_options/color-black/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/_options/color\\-gold/?$",
+      "dest": "/in/ring-pro/buy/_options/color-gold/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/_options/color\\-silver/?$",
+      "dest": "/in/ring-pro/buy/_options/color-silver/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/_options/color\\-titanium/?$",
+      "dest": "/in/ring-pro/buy/_options/color-titanium/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/buy/_options/edition\\-dune\\-part\\-three/?$",
+      "dest": "/in/ring-pro/buy/_options/edition-dune-part-three/index.html"
+    },
+    {
+      "src": "^/in/ring\\-pro/faq/?$",
+      "dest": "/in/ring-pro/faq/index.html"
+    },
+    {
+      "src": "^/in/ring/?$",
+      "dest": "/in/ring/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/?$",
+      "dest": "/in/ring/buy/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/color\\-aster_black/?$",
+      "dest": "/in/ring/buy/_options/color-aster_black/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/color\\-bionic_gold/?$",
+      "dest": "/in/ring/buy/_options/color-bionic_gold/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/color\\-matte_grey/?$",
+      "dest": "/in/ring/buy/_options/color-matte_grey/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/color\\-raw_titanium/?$",
+      "dest": "/in/ring/buy/_options/color-raw_titanium/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/color\\-space_silver/?$",
+      "dest": "/in/ring/buy/_options/color-space_silver/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/flow\\-clue/?$",
+      "dest": "/in/ring/buy/_options/flow-clue/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/_options/herocategory\\-veterans/?$",
+      "dest": "/in/ring/buy/_options/herocategory-veterans/index.html"
+    },
+    {
+      "src": "^/in/ring/buy/better\\-help/?$",
+      "dest": "/in/ring/buy/better-help/index.html"
+    },
+    {
+      "src": "^/in/ring/claim/?$",
+      "dest": "/in/ring/claim/index.html"
+    },
+    {
+      "src": "^/in/ring/claim/fox/?$",
+      "dest": "/in/ring/claim/fox/index.html"
+    },
+    {
+      "src": "^/in/ring/faq/?$",
+      "dest": "/in/ring/faq/index.html"
+    },
+    {
+      "src": "^/in/ring/pro\\-vs\\-air/?$",
+      "dest": "/in/ring/pro-vs-air/index.html"
+    },
+    {
+      "src": "^/in/ring/reviews/?$",
+      "dest": "/in/ring/reviews/index.html"
+    },
+    {
+      "src": "^/in/shop/?$",
+      "dest": "/in/shop/index.html"
+    },
+    {
+      "src": "^/in/termsAndCondition/?$",
+      "dest": "/in/termsAndCondition/index.html"
+    },
+    {
+      "src": "^/in/termsOfSale/UltrahumanM1/?$",
+      "dest": "/in/termsOfSale/UltrahumanM1/index.html"
+    },
+    {
+      "src": "^/in/termsOfSale/UltrahumanRing/?$",
+      "dest": "/in/termsOfSale/UltrahumanRing/index.html"
+    },
+    {
+      "src": "^/in/troubleshoot/?$",
+      "dest": "/in/troubleshoot/index.html"
+    },
+    {
+      "src": "^/in/ultrahuman\\-x\\-clue/?$",
+      "dest": "/in/ultrahuman-x-clue/index.html"
+    },
+    {
+      "src": "^/in/ultrasignal/?$",
+      "dest": "/in/ultrasignal/index.html"
+    },
+    {
+      "src": "^/in/why\\-ultrahuman/?$",
+      "dest": "/in/why-ultrahuman/index.html"
+    },
+    {
+      "src": "^/in/window\\-of\\-opportunity/?$",
+      "dest": "/in/window-of-opportunity/index.html"
+    },
+    {
+      "src": "^/in/womens\\-health/?$",
+      "dest": "/in/womens-health/index.html"
+    },
+    {
+      "src": "^/in/x/?$",
+      "dest": "/in/x/index.html"
+    },
+    {
+      "src": "^/in/x/faq/?$",
+      "dest": "/in/x/faq/index.html"
+    },
+    {
+      "src": "^/in/x/redeem/?$",
+      "dest": "/in/x/redeem/index.html"
+    },
+    {
+      "src": "^/ogdb/?$",
+      "dest": "/ogdb/index.html"
+    },
+    {
+      "src": "^/science/?$",
+      "dest": "/science/index.html"
+    },
+    {
+      "src": "^/science/explainers/?$",
+      "dest": "/science/explainers/index.html"
+    },
+    {
+      "src": "^/science/studies/?$",
+      "dest": "/science/studies/index.html"
     }
   ]
 }

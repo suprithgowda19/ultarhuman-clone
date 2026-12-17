@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="150px" height="152px" viewBox="0 0 150 152" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon / system / 24 / play  / default </title>
+    <defs>
+        <filter x="-85.0%" y="-85.0%" width="270.0%" height="270.0%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="10" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="17" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Sections" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon-/-system-/-24-/-play--/-default-" transform="translate(21.000000, 26.000000)" fill="#FFFFFF" filter="url(#filter-1)">
+            <g transform="translate(42.000000, 37.000000)">
+                <path d="M1.40042408,0.170022984 L22.9805107,11.7428089 C23.6747991,12.115136 23.9358003,12.9797987 23.5634732,13.6740871 C23.4307658,13.9215502 23.2279739,14.1243421 22.9805107,14.2570496 L1.40042406,25.8298349 C0.937565132,26.078053 0.361123347,25.9040522 0.112905297,25.4411933 C0.0387865901,25.3029821 -3.31146284e-15,25.1485855 0,24.9917547 L0,1.0081032 C-6.43202625e-17,0.4828884 0.425770721,0.0571176787 0.950985522,0.0571176787 C1.10781635,0.0571176787 1.26221291,0.0959042718 1.40042408,0.170022984 Z" id="Rectangle"></path>
+            </g>
+        </g>
+    </g>
+</svg>

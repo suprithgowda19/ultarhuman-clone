@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="93px" height="16px" viewBox="0 0 93 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 24 Copy</title>
+    <defs>
+        <linearGradient x1="50%" y1="38.8763999%" x2="49.3753589%" y2="38.8763999%" id="linearGradient-1">
+            <stop stop-color="#212121" offset="0%"></stop>
+            <stop stop-color="#FD9400" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Desktop" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ProducPage" transform="translate(-28.000000, -949.000000)" fill-rule="nonzero">
+            <g id="Group-24-Copy" transform="translate(28.000000, 949.000000)">
+                <g id="noun-star-4801041-copy-10" fill="#FD9400">
+                    <polygon id="Path" points="8.41155408 0 10.9832795 5.30451741 16.8233 6.11125675 12.5725247 10.1964257 13.6101857 16 8.41149014 13.2199559 3.21247482 16 4.25013587 10.1964257 0 6.11125675 5.83938105 5.30451741"></polygon>
+                </g>
+                <g id="noun-star-4801041-copy-9" transform="translate(18.823300, 0.000000)" fill="#FD9400">
+                    <polygon id="Path" points="8.41155408 0 10.9832795 5.30451741 16.8233 6.11125675 12.5725247 10.1964257 13.6101857 16 8.41149014 13.2199559 3.21247482 16 4.25013587 10.1964257 0 6.11125675 5.83938105 5.30451741"></polygon>
+                </g>
+                <g id="noun-star-4801041-copy-8" transform="translate(37.646600, 0.000000)" fill="#FD9400">
+                    <polygon id="Path" points="8.41155408 0 10.9832795 5.30451741 16.8233 6.11125675 12.5725247 10.1964257 13.6101857 16 8.41149014 13.2199559 3.21247482 16 4.25013587 10.1964257 0 6.11125675 5.83938105 5.30451741"></polygon>
+                </g>
+                <g id="noun-star-4801041-copy-7" transform="translate(56.469900, 0.000000)" fill="#FD9400">
+                    <polygon id="Path" points="8.41155408 0 10.9832795 5.30451741 16.8233 6.11125675 12.5725247 10.1964257 13.6101857 16 8.41149014 13.2199559 3.21247482 16 4.25013587 10.1964257 0 6.11125675 5.83938105 5.30451741"></polygon>
+                </g>
+                <g id="noun-star-4801041-copy-11" transform="translate(75.293200, 0.000000)" fill="url(#linearGradient-1)">
+                    <polygon id="Path" points="8.41155408 0 10.9832795 5.30451741 16.8233 6.11125675 12.5725247 10.1964257 13.6101857 16 8.41149014 13.2199559 3.21247482 16 4.25013587 10.1964257 0 6.11125675 5.83938105 5.30451741"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 974.774 1384.86" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Background Vectors">
+<path id="Vector 3455" d="M0.943683 0.000160191L0.5 1384.86" stroke="url(#paint0_linear_944_1094)" stroke-opacity="0.2" stroke-dasharray="10 10"/>
+<path id="Vector 3456" d="M325.387 0.000160191L324.943 1384.86" stroke="url(#paint1_linear_944_1094)" stroke-opacity="0.2" stroke-dasharray="10 10"/>
+<path id="Vector 3457" d="M649.83 0.000160191L649.387 1384.86" stroke="url(#paint2_linear_944_1094)" stroke-opacity="0.2" stroke-dasharray="10 10"/>
+<path id="Vector 3458" d="M974.274 0.000160191L973.83 1384.86" stroke="url(#paint3_linear_944_1094)" stroke-opacity="0.2" stroke-dasharray="10 10"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_944_1094" x1="1.44368" y1="0.000320382" x2="1" y2="1384.86" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.177885"/>
+<stop offset="0.485577"/>
+<stop offset="0.759615"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_944_1094" x1="325.887" y1="0.000320382" x2="325.443" y2="1384.86" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.177885"/>
+<stop offset="0.485577"/>
+<stop offset="0.759615"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_944_1094" x1="650.33" y1="0.000320382" x2="649.887" y2="1384.86" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.177885"/>
+<stop offset="0.485577"/>
+<stop offset="0.759615"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_944_1094" x1="974.774" y1="0.000320382" x2="974.33" y2="1384.86" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.177885"/>
+<stop offset="0.485577"/>
+<stop offset="0.759615"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

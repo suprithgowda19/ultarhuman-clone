@@ -1,0 +1,71 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * futura-pt-condensed:
+ *   - http://typekit.com/eulas/00000000000000007758da46
+ *   - http://typekit.com/eulas/00000000000000007758da47
+ *   - http://typekit.com/eulas/00000000000000007758da48
+ *   - http://typekit.com/eulas/00000000000000007758da49
+ *   - http://typekit.com/eulas/0000000000000000775e42a2
+ *   - http://typekit.com/eulas/00000000000000007758da4b
+ *   - http://typekit.com/eulas/00000000000000007758da4c
+ *   - http://typekit.com/eulas/00000000000000007758da4d
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2025-11-19 13:06:08 UTC"}*/
+
+@import url("/assets/p.typekit.net/261d601a3ec533f4/p.css");
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/553add4cbef087fd/l.woff2") format("woff2"),url("/assets/use.typekit.net/da740618ddfad11b/d.woff") format("woff"),url("/assets/use.typekit.net/1c58fe863dd02d9a/a.otf") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/aa8265e07d73bfcf/l.woff2") format("woff2"),url("/assets/use.typekit.net/d5f61a5b1a426598/d.woff") format("woff"),url("/assets/use.typekit.net/dea6f66159c48863/a.otf") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/75b66158679b1dcd/l.woff2") format("woff2"),url("/assets/use.typekit.net/8c434400f6a57a97/d.woff") format("woff"),url("/assets/use.typekit.net/187449c53dcf0064/a.otf") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/da50c712b6dc59a5/l.woff2") format("woff2"),url("/assets/use.typekit.net/7e339f3d37c6de50/d.woff") format("woff"),url("/assets/use.typekit.net/a51cd7b745f62493/a.otf") format("opentype");
+font-display:auto;font-style:italic;font-weight:500;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/e3d7ec01b2e83762/l.woff2") format("woff2"),url("/assets/use.typekit.net/2f9e93dd30fd1f75/d.woff") format("woff"),url("/assets/use.typekit.net/2e53ad0d8497048a/a.otf") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/f53451e6af35e5a6/l.woff2") format("woff2"),url("/assets/use.typekit.net/202d910ffe52ad57/d.woff") format("woff"),url("/assets/use.typekit.net/4e3e9ecc09593574/a.otf") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/79ebafb278c26529/l.woff2") format("woff2"),url("/assets/use.typekit.net/8dc478a0142516f1/d.woff") format("woff"),url("/assets/use.typekit.net/1b6f3fa6a6537fe3/a.otf") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+@font-face {
+font-family:"futura-pt-condensed";
+src:url("/assets/use.typekit.net/4caac4ca7169785e/l.woff2") format("woff2"),url("/assets/use.typekit.net/d85ec111adc74353/d.woff") format("woff"),url("/assets/use.typekit.net/a2e8145b412574ef/a.otf") format("opentype");
+font-display:auto;font-style:italic;font-weight:800;font-stretch:normal;
+}
+
+.tk-futura-pt-condensed { font-family: "futura-pt-condensed",sans-serif; }
